@@ -15,6 +15,7 @@ repoyu Claude Code'a verin, "bu sistemi kur" deyin, gerisini o halletsin.
 
 ## Açık kitler
 
+- **[ikinci-beyin-kit](https://github.com/UgurKeskekci/ikinci-beyin-kit)**: Claude her oturumda sizi hatırlasın. Tek klasör ve birkaç Markdown dosyası: kim olduğunuz, nasıl çalıştığınız, her projede nerede kaldığınız. Mac ve Windows'ta gizli bir repoyla senkron, kurulacak program yok.
 - **[app-store-kiti](https://github.com/UgurKeskekci/app-store-kiti)**: uygulamanızı ya da oyununuzu App Store'a yüklemek için tek dosya. Yapay zekaya verirsiniz; mağaza metinlerini, ekran görüntülerini, tanıtım videosunu, gizlilik ve abonelik ayarlarını hazırlar.
 - **[claude-orkestra](https://github.com/UgurKeskekci/claude-orkestra)**: Claude Code'u yönetici yapın; video izleme ve uzun okuma Gemini'ye, çok dosyalı kod Codex'e gitsin, sonucu Claude denetlesin. Claude limitiniz ağır işte bitmesin.
 - **[yapay-zeka-ofisi](https://github.com/UgurKeskekci/yapay-zeka-ofisi)**: Hermes Agent ile 7/24 çalışan beş kişilik yapay zeka ekibi. Telegram'dan iş verirsiniz; araştırır, fiyat izler, kod düzeltir, takılınca işi Claude Code'a devreder. Adım adım kurulum ve hazır senaryolar.
